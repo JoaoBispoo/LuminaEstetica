@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <!-- Define a codificação para exibir corretamente acentos e caracteres do português. -->
+  <meta charset="utf-8">
+  <!-- Mantém a escala correta em celulares e permite que o CSS responsivo funcione. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Resume o propósito da clínica nos resultados de busca. -->
+  <meta name="description"
+    content="Na Lumina Estética, beleza natural, cuidado personalizado e bem-estar caminham juntos. Agende sua avaliação em São Paulo.">
+  <!-- Dá nome à página na aba do navegador. -->
+  <meta name="theme-color" content="#FAF7F4">
+  <!-- Usa o ícone da identidade visual como favicon exibido na guia do navegador. -->
+  <link rel="icon" type="image/png" href="img/Icone.png">
+  <title>Lumina Estética | Beleza natural, cuidado integral</title>
+  <!-- Carrega as fontes escolhidas pela identidade visual antes da folha de estilos. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- Mantém toda a apresentação visual no arquivo CSS separado. -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Adia o JavaScript até que o HTML tenha sido interpretado. -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Link acessível para visitantes que navegam pelo teclado e querem pular a navegação. -->
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho fixo com marca, navegação e acesso rápido ao agendamento. -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Lumina Estética, ir para o início">
+        <img class="brand-mark" src="img/Logo.png" alt="" width="110" height="96">
+        <span class="brand-copy"><strong>Lumina</strong><small>ESTÉTICA</small></span>
+      </a>
+
+      <!-- O botão controla a navegação em telas pequenas e informa seu estado a leitores de tela. -->
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Os links apontam para as seções da mesma página e são tratados pelo scroll suave do navegador. -->
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+        <a class="button button-small nav-cta"
+          href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lumina%20Est%C3%A9tica."
+          target="_blank" rel="noopener noreferrer">Agende sua avaliação</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal, organizado em seções semânticas para facilitar leitura e navegação. -->
+  <main id="conteudo">
+    <!-- Abertura da página com proposta de valor, chamada para ação e retrato editorial. -->
+    <section class="hero section-pad" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Cuidado que revela sua essência</p>
+          <h1 id="hero-title">Realce a sua <em>beleza natural</em></h1>
+          <p class="hero-description">Um espaço de pausa, cuidado e confiança. Tratamentos pensados para você se sentir
+            bem na própria pele — em cada fase da sua jornada.</p>
+          <div class="hero-actions">
+            <a class="button"
+              href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lumina%20Est%C3%A9tica."
+              target="_blank" rel="noopener noreferrer">Agendar avaliação <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#servicos">Conheça nossos cuidados <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="note-sparkle" aria-hidden="true">✳</span>
+            <p><strong>Beleza com intenção.</strong><br>Autocuidado que começa de dentro para fora.</p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img class="hero-image"
+              src="img/hero.jpg"
+              alt="Mulher com pele luminosa em um momento de autocuidado" fetchpriority="high">
+          </div>
+          <div class="hero-stamp" aria-label="Cuidado, equilíbrio e beleza natural">
+            <span class="stamp-top">CUIDADO • EQUILÍBRIO •</span><span class="stamp-center">L</span><span
+              class="stamp-bottom">BELEZA NATURAL</span>
+          </div>
+          <div class="hero-caption"><span class="caption-dot"></span> Sua beleza, no seu tempo.</div>
+        </div>
+      </div>
+      <div class="hero-bottom-wave" aria-hidden="true"></div>
+    </section>
+
+    <!-- Apresenta em quatro pontos o jeito de cuidar da clínica. -->
+    <section class="pillars section-pad section-pad-tight" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow">A essência Lumina</p>
+          <h2 id="pillars-title">Cuidar de você é o nosso <em>propósito</em></h2>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <span class="pillar-number">01</span><span class="pillar-icon" aria-hidden="true">✧</span>
+            <h3>Sofisticação e leveza</h3>
+            <p>Um ambiente acolhedor, onde cada detalhe convida você a desacelerar.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-number">02</span><span class="pillar-icon" aria-hidden="true">♡</span>
+            <h3>Cuidado personalizado</h3>
+            <p>Escuta atenta e planos de cuidado desenhados para suas necessidades.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-number">03</span><span class="pillar-icon" aria-hidden="true">◉</span>
+            <h3>Tecnologia e segurança</h3>
+            <p>Protocolos criteriosos e recursos modernos em cada atendimento.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-number">04</span><span class="pillar-icon" aria-hidden="true">❋</span>
+            <h3>Bem-estar integral</h3>
+            <p>Beleza e equilíbrio em harmonia com o que faz bem para você.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mostra os quatro grupos de tratamentos com links para iniciar uma conversa. -->
+    <section class="services section-pad" id="servicos" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading services-heading">
+          <div>
+            <p class="eyebrow">Nossos cuidados</p>
+            <h2 id="services-title">Um cuidado para <em>cada você</em></h2>
+          </div>
+          <p>Descubra experiências que respeitam sua individualidade e valorizam a beleza que já existe em você.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card service-card-featured">
+            <div class="service-image service-image-one"><img
+                src="img/facial.jpg"
+                alt="Profissional realizando tratamento facial relaxante" loading="lazy"><span class="service-icon"
+                aria-hidden="true"><svg viewBox="0 0 32 32">
+                  <path d="M16 27s-10-6.2-10-14a5.5 5.5 0 0 1 10-3.2A5.5 5.5 0 0 1 26 13c0 7.8-10 14-10 14Z" />
+                  <path d="M10 16h3l2-4 3 8 2-4h2" />
+                </svg></span></div>
+            <div class="service-content">
+              <p class="service-kicker">01 / Rosto</p>
+              <h3>Estética Facial</h3>
+              <p>Rituais e protocolos para uma pele cuidada, viçosa e cheia de vida.</p><a class="service-link"
+                href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20Est%C3%A9tica%20Facial."
+                target="_blank" rel="noopener noreferrer">Descobrir tratamentos <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-image service-image-two"><img
+                src="img/corporal.jpg"
+                alt="Ambiente sereno para cuidados corporais e relaxamento" loading="lazy"><span class="service-icon"
+                aria-hidden="true"><svg viewBox="0 0 32 32">
+                  <path d="M16 4c-4 5-7 8-7 14a7 7 0 0 0 14 0c0-6-3-9-7-14Z" />
+                  <path d="M12 19c.4 2 1.7 3 4 3" />
+                </svg></span></div>
+            <div class="service-content">
+              <p class="service-kicker">02 / Corpo</p>
+              <h3>Estética Corporal</h3>
+              <p>Cuidados que promovem conforto, confiança e conexão com seu corpo.</p><a class="service-link"
+                href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20Est%C3%A9tica%20Corporal."
+                target="_blank" rel="noopener noreferrer">Descobrir tratamentos <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-image service-image-three"><img
+                src="img/laser.jpg"
+                alt="Detalhe de cuidado profissional com a pele" loading="lazy"><span class="service-icon"
+                aria-hidden="true"><svg viewBox="0 0 32 32">
+                  <path d="M16 4v24M4 16h24M7.5 7.5l17 17m0-17-17 17" />
+                  <circle cx="16" cy="16" r="10" />
+                </svg></span></div>
+            <div class="service-content">
+              <p class="service-kicker">03 / Tecnologia</p>
+              <h3>Depilação a Laser</h3>
+              <p>Tecnologia e cuidado em um protocolo pensado para sua pele.</p><a class="service-link"
+                href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20Depila%C3%A7%C3%A3o%20a%20Laser."
+                target="_blank" rel="noopener noreferrer">Descobrir tratamentos <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-image service-image-four"><img
+                src="img/bem-estar.jpg"
+                alt="Espaço de bem-estar preparado para um momento de cuidado" loading="lazy"><span class="service-icon"
+                aria-hidden="true"><svg viewBox="0 0 32 32">
+                  <path d="M16 26s-9-5.7-9-13a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7.3-9 13-9 13Z" />
+                  <path d="M12 16h2l2-4 2 8 2-4h2" />
+                </svg></span></div>
+            <div class="service-content">
+              <p class="service-kicker">04 / Equilíbrio</p>
+              <h3>Bem-estar &amp; Pele</h3>
+              <p>Experiências relaxantes e cuidados que celebram a saúde da pele.</p><a class="service-link"
+                href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20Bem-estar%20e%20Sa%C3%BAde%20da%20Pele."
+                target="_blank" rel="noopener noreferrer">Descobrir tratamentos <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="services-footnote"><span aria-hidden="true">✳</span> Cada jornada começa com uma conversa e uma
+          avaliação individual.</div>
+      </div>
+    </section>
+
+    <!-- Conta a proposta da clínica ao lado de uma imagem que evoca serenidade. -->
+    <section class="about section-pad" id="sobre" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-photo-frame"><img
+              src="img/clinica.jpg"
+              alt="Sala tranquila e acolhedora para um atendimento de estética" loading="lazy"></div>
+          <div class="about-note"><span class="about-note-icon" aria-hidden="true">✧</span>
+            <p>Um convite para<br><strong>voltar para você.</strong></p>
+          </div>
+          <span class="about-decor" aria-hidden="true">L</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Um pouco sobre nós</p>
+          <h2 id="about-title">Seu espaço para florescer <em>por inteiro</em></h2>
+          <p class="about-lead">A Lumina nasceu do desejo de tornar o autocuidado uma experiência leve, próxima e cheia
+            de significado.</p>
+          <p>Acreditamos que a beleza natural aparece quando existe espaço para se sentir bem. Por isso, nossa equipe
+            une acolhimento, conhecimento e atenção aos detalhes para acompanhar cada pessoa com respeito e delicadeza.
+          </p>
+          <p>Mais do que procedimentos, oferecemos momentos para você se reconectar consigo — com uma pele saudável,
+            luminosa e cuidada com carinho.</p>
+          <div class="about-signature"><span class="signature-line"></span><span>Com carinho, equipe Lumina</span></div>
+          <a class="button button-outline" href="#contato">Venha nos conhecer <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos de demonstração representam exemplos de conteúdo e podem ser editados pela clínica. -->
+    <section class="testimonials section-pad" id="depoimentos" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow">Palavras que acolhem</p>
+          <h2 id="testimonials-title">Histórias de cuidado e <em>confiança</em></h2>
+          <p class="heading-description">Cada sorriso conta um pouco do que construímos juntas.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Desde a primeira conversa me senti acolhida. O cuidado é muito atencioso e o espaço transmite
+              uma paz deliciosa. Saio sempre me sentindo renovada.</blockquote>
+            <div class="client"><span class="client-avatar">M</span><span><strong>Mariana S.</strong><small>Cliente
+                  Lumina</small></span></div>
+          </article>
+          <article class="testimonial-card testimonial-card-highlight">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Encontrei um lugar onde escutam o que eu preciso e cuidam de cada detalhe. Minha relação com o
+              autocuidado mudou para melhor.</blockquote>
+            <div class="client"><span class="client-avatar">C</span><span><strong>Camila R.</strong><small>Cliente
+                  Lumina</small></span></div>
+          </article>
+          <article class="testimonial-card">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Ambiente lindo, profissionais cuidadosas e uma experiência muito especial. Recomendo para quem
+              busca se cuidar com tranquilidade.</blockquote>
+            <div class="client"><span class="client-avatar">F</span><span><strong>Fernanda A.</strong><small>Cliente
+                  Lumina</small></span></div>
+          </article>
+        </div>
+        <p class="testimonial-demo-note">Depoimentos ilustrativos para apresentação do layout.</p>
+      </div>
+    </section>
+
+    <!-- Faixa editorial convida a pessoa a transformar interesse em uma conversa. -->
+    <section class="appointment-band" aria-label="Agendamento de avaliação">
+      <div class="container appointment-inner">
+        <div>
+          <p class="eyebrow">Seu próximo momento começa aqui</p>
+          <h2>Você merece esse <em>tempo para você.</em></h2>
+        </div><a class="button button-light"
+          href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lumina%20Est%C3%A9tica."
+          target="_blank" rel="noopener noreferrer">Vamos conversar <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- Reúne formulário demonstrativo, dados fictícios editáveis, redes sociais e mapa de referência. -->
+    <section class="contact section-pad" id="contato" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading contact-heading">
+          <div>
+            <p class="eyebrow">Estamos por perto</p>
+            <h2 id="contact-title">Vamos conversar sobre <em>você?</em></h2>
+          </div>
+          <p>Conte um pouquinho do que procura. Nossa equipe terá prazer em ajudar a encontrar o cuidado ideal.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-detail"><span class="detail-icon" aria-hidden="true">⌖</span>
+              <div>
+                <h3>Visite a clínica</h3>
+                <p>Rua dos Pinheiros, 480 — Pinheiros<br>São Paulo, SP · CEP 05422-001</p><a
+                  href="https://maps.google.com/?q=Rua+dos+Pinheiros+480+Sao+Paulo" target="_blank"
+                  rel="noopener noreferrer">Ver no mapa ↗</a>
+              </div>
+            </div>
+            <div class="contact-detail"><span class="detail-icon" aria-hidden="true">◷</span>
+              <div>
+                <h3>Horários</h3>
+                <p>Segunda a sexta, 9h às 19h<br>Sábado, 9h às 14h</p>
+              </div>
+            </div>
+            <div class="contact-detail"><span class="detail-icon" aria-hidden="true">⌕</span>
+              <div>
+                <h3>Fale com a gente</h3>
+                <p><a href="tel:+5511998765432">(11) 99876-5432</a><br><a
+                    href="mailto:oi@luminaestetica.com.br">oi@luminaestetica.com.br</a></p>
+              </div>
+            </div>
+            <div class="social-links"><span>Um pouco mais de Lumina</span><a href="https://instagram.com/"
+                target="_blank" rel="noopener noreferrer" aria-label="Instagram da Lumina Estética">Instagram ↗</a><a
+                href="https://facebook.com/" target="_blank" rel="noopener noreferrer"
+                aria-label="Facebook da Lumina Estética">Facebook ↗</a></div>
+            <div class="map-frame"><iframe title="Mapa da região da clínica Lumina Estética em Pinheiros, São Paulo"
+                src="https://maps.google.com/maps?q=Rua%20dos%20Pinheiros%20480%2C%20S%C3%A3o%20Paulo&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <p class="form-eyebrow">Um primeiro passo</p>
+            <h3>Deixe sua mensagem</h3>
+            <p class="form-intro">Preencha seus dados e vamos continuar essa conversa pelo WhatsApp.</p>
+            <label for="nome">Seu nome</label><input id="nome" name="nome" type="text" autocomplete="name"
+              placeholder="Como podemos chamar você?" required>
+            <div class="form-row">
+              <div><label for="email">Seu e-mail</label><input id="email" name="email" type="email" autocomplete="email"
+                  placeholder="voce@email.com" required></div>
+              <div><label for="telefone">Seu telefone</label><input id="telefone" name="telefone" type="tel"
+                  autocomplete="tel" placeholder="(11) 99999-9999" required></div>
+            </div>
+            <label for="mensagem">Como podemos ajudar?</label><textarea id="mensagem" name="mensagem" rows="4"
+              placeholder="Conte o que você está buscando..." required></textarea>
+            <button class="button form-submit" type="submit">Enviar pelo WhatsApp <span
+                aria-hidden="true">↗</span></button>
+            <p class="form-privacy">Ao enviar, seus dados serão usados apenas para responder sua mensagem.</p>
+          </form>
+        </div>
+        <p class="fictional-data-note">Endereço, telefone, e-mail, mapa, horários e depoimentos são dados fictícios de
+          demonstração. Substitua-os pelos dados oficiais antes de publicar o site.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé com marca, navegação auxiliar e informação legal. -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="#inicio"
+          aria-label="Lumina Estética, voltar ao início"><img class="brand-mark" src="img/Logo.png" alt="" width="110"
+            height="96"><span class="brand-copy"><strong>Lumina</strong><small>ESTÉTICA</small></span></a>
+        <p>Beleza natural, cuidado integral<br>e um espaço para você florescer.</p>
+      </div>
+      <div class="footer-nav">
+        <h2>Explore</h2><a href="#sobre">Nossa essência</a><a href="#servicos">Tratamentos</a><a
+          href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a>
+      </div>
+      <div class="footer-contact">
+        <h2>Fale com a gente</h2><a href="tel:+5511998765432">(11) 99876-5432</a><a
+          href="mailto:oi@luminaestetica.com.br">oi@luminaestetica.com.br</a>
+        <p>Pinheiros · São Paulo, SP</p>
+      </div>
+      <div class="footer-cta"><span>Um carinho no seu dia</span><a class="button button-outline"
+          href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lumina%20Est%C3%A9tica."
+          target="_blank" rel="noopener noreferrer">Agendar avaliação ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Lumina Estética. Todos os direitos
+        reservados.</span><span>Conteúdo informativo. Resultados podem variar de pessoa para pessoa.</span><a
+        href="#topo">Voltar ao topo ↑</a></div>
+  </footer>
+
+  <!-- Atalho flutuante sempre disponível para iniciar uma conversa no WhatsApp. -->
+  <a class="whatsapp-float"
+    href="https://wa.me/5511998765432?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20a%20Lumina%20Est%C3%A9tica."
+    target="_blank" rel="noopener noreferrer" aria-label="Fale com a Lumina Estética pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path
+        d="M16 3.4A12.4 12.4 0 0 0 5.4 22.2L4 28l6-1.4A12.5 12.5 0 1 0 16 3.4Zm0 22.6a10 10 0 0 1-5.1-1.4l-.4-.2-3.5.8.9-3.4-.3-.5a10.1 10.1 0 1 1 8.4 4.7Zm5.5-7.6c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.3-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.6.8.2 1.5.2 2 .1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.4Z" />
+    </svg>
+  </a>
+</body>
+
+</html>
