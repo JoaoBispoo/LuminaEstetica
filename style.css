@@ -303,12 +303,6 @@ textarea:focus-visible {
   text-transform: uppercase;
 }
 
-.eyebrow-line {
-  display: inline-block;
-  width: 27px;
-  height: 1px;
-  background: var(--color-dourado);
-}
 
 .hero h1,
 .section-heading h2,
